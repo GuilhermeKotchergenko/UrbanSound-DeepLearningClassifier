@@ -1,0 +1,11 @@
+# Generated from notebook imports in trabalhoAC2.ipynb
+numpy
+pandas
+matplotlib
+seaborn
+librosa
+soundfile
+tqdm
+scikit-learn
+tensorflow
+jinja2>=3.1
